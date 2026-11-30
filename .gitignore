@@ -11,3 +11,6 @@ Thumbs.db
 drizzle/meta/
 uploads/
 *.tsbuildinfo
+
+# Serena plugin project config
+.serena/
