@@ -11,3 +11,6 @@ Thumbs.db
 drizzle/meta/
 uploads/
 *.tsbuildinfo
+
+# Serena code-analysis plugin local state
+.serena/
